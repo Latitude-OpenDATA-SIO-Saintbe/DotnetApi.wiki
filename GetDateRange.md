@@ -98,3 +98,4 @@ Fetching weather data from 2024-11-24 to 2024-11-30...
 ## Conclusion
 
 The **`GetDateRange`** method is an essential utility for time-based applications that need to calculate date ranges based on a reference date and a specified period. By using this method, you can easily determine the start and end dates of a given period, making it highly useful for applications that involve data segmentation by time. Proper error handling and consideration of time zone changes will help ensure its robustness in production environments.
+[mermaid scheme](https://www.mermaidchart.com/raw/a2c0521e-90ca-42a2-97e5-ea13af34b491?theme=dark&version=v0.1&format=svg)
