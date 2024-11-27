@@ -48,6 +48,7 @@ Where:
 - \( \Delta \phi = \phi_2 - \phi_1 \) and \( \Delta \lambda = \lambda_2 - \lambda_1 \),
 - \( R \) is the radius of the Earth (mean radius = 6,371 km),
 - \( d \) is the distance between the two points (in kilometers).
+![image](https://sketchplanations.com/_next/image?url=https%3A%2F%2Fimages.prismic.io%2Fsketchplanations%2Fe1e45776-aa40-4806-820e-b5c5b8050f4b_SP%2B687%2B-%2BThe%2Bhaversine%2Bformula.png%3Fauto%3Dcompress%2Cformat&w=1080&q=75)
 
 ## Usage Example
 
